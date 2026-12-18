@@ -1,16 +1,19 @@
-## Hi there 👋
+# Greetings, I'm ScarletVector38
 
-<!--
-**ScarletVector38/ScarletVector38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Software architect.
 
-Here are some ideas to get you started:
+> Hello world, I'm a frontend engineer. Working on open source. Building with Go & PostgreSQL. Enjoys home labs and plants. Speaks Portuguese & Latvian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly testing, self-hosting and Python.
+
+**What do you do?**
+I'm a software architect. Creating with code. Based in Madison, US.
+
+**Which languages do you speak?**
+Speaks Croatian, Vietnamese & a bit of Swedish.
+
+**What are you working on right now?**
+Around Madison, US; Learning Ruby and PHP.
+
+_Cheers!_
